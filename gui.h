@@ -7,8 +7,13 @@
 
 enum namesMap{
     OCEAN,
-    BOH,
-    VEDIAMO
+    OTHER_OCEAN,
+    CAVE_64,
+    CAVE_256,
+    MAZE_64,
+    MAZE_128,
+    MAZE_256,
+    WAR
 };
 
 enum namesAlgorithm{
@@ -33,10 +38,10 @@ public:
     void Init(int screenWidth, int screenHeight, std::string title);
     
     // Gestisce Input e Logica UI (ImGui)
-    void Update();
+    void Update(Environment *env);
     
     // Disegna la Mappa (Raylib)
-    void DrawEnvironment(Environment& env);
+    void DrawEnvironment(Environment &env);
     
     // Disegna l'interfaccia (ImGui)
     void DrawInterface(Environment env);

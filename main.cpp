@@ -6,16 +6,17 @@ int main(void){
     GuiManager gui;
 
     gui.Init(1024, 768, "Progetto AI Modulare");
+    Environment env = ocean;
 
     while (!WindowShouldClose()) {
-        gui.Update();
+        gui.Update(&env);
 
         BeginDrawing();
         ClearBackground(BLACK);
 
-        gui.DrawEnvironment(ocean);
+        gui.DrawEnvironment(env);
 
-        gui.DrawInterface(ocean);
+        gui.DrawInterface(env);
 
         EndDrawing();
     }

@@ -23,6 +23,10 @@ int Environment::getWidth(){
     return width;
 }
 
+std::string Environment::getName(){
+    return map;
+}
+
 Environment otherOcean(64, 64,
         "2222222222222222222222222222222222222222222222222222222222222222"
         "2222222222222222222222211122222222222222222222222222222222222222"
